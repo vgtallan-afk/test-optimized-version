@@ -1,0 +1,1220 @@
+<!DOCTYPE html>
+
+<html lang="en" style="margin: 0px; padding: 0px; width: 100%; max-width: 100%; overflow-x: hidden;"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>DATE IN 7 - Get Real Dates in 7 Days</title>
+<meta content="DATE IN 7 is a simple 7-day dating app system for men who want better profiles, better messages, and real dates." name="description"/>
+<link as="image" fetchpriority="high" href="assets/image-2.webp" rel="preload"/>
+<style>
+    :root{
+      --black:#000;
+      --dark:#222;
+      --card:#262626;
+      --red:#b0160d;
+      --red2:#e53935;
+      --blue:#2088ff;
+      --gold:#d4af37;
+      --green:#13a51f;
+      --gray:#e9e9e9;
+      --mid:#969693;
+      --text:#f6f6f6;
+      --muted:#cfcfcf;
+      --radius:18px;
+      --shadow:0 18px 45px rgba(0,0,0,.28);
+      --max:430px;
+    }
+
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;background:#111}
+    body{
+      margin:0;
+      font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
+      color:var(--text);
+      background:#111;
+      font-weight:700;
+      line-height:1.22;
+    }
+    img{max-width:100%;display:block;height:auto}
+    a{color:inherit;text-decoration:none}
+    .page{
+      width:100%;
+      max-width:var(--max);
+      margin:0 auto;
+      background:#000;
+      overflow:hidden;
+      box-shadow:0 0 80px rgba(0,0,0,.4);
+    }
+    section{padding:42px 22px}
+    .section-tight{padding-top:28px;padding-bottom:28px}
+    .black{background:#000}
+    .dark{background:#242424}
+    .gray{background:#979794;color:#111}
+    .light{background:#fff;color:#111}
+    .soft{background:#eee;color:#111}
+    .red-bg{background:#a8140b}
+    .center{text-align:center}
+    .logo{width:138px;margin:0 auto 24px}
+    .logo-wide{width:190px;margin:18px auto 24px}
+    .mt-sm{margin-top:18px}.mt{margin-top:28px}.mt-lg{margin-top:40px}
+    .mb-none{margin-bottom:0}
+    .headline{
+      font-size:29px;
+      letter-spacing:-.7px;
+      line-height:1.11;
+      margin:0 auto 30px;
+      max-width:370px;
+    }
+    .headline-lg{font-size:34px;line-height:1.08;letter-spacing:-1px}
+    .subhead{
+      font-size:22px;
+      line-height:1.16;
+      margin:0 auto 24px;
+      max-width:365px;
+    }
+    .copy{
+      font-size:18px;
+      font-weight:600;
+      line-height:1.45;
+      color:var(--muted);
+      margin:0 auto;
+      max-width:365px;
+    }
+    .copy.dark-text{color:#333}
+    .blue{color:var(--blue)} .red{color:#ff3333} .gold{color:var(--gold)} .green{color:var(--green)} .white{color:#fff}.black-text{color:#111}.muted{color:#777}
+    .check-list{list-style:none;padding:0;margin:22px auto 34px;max-width:360px;text-align:left;font-size:16px;line-height:1.45;font-weight:700}
+    .check-list li{display:flex;gap:8px;margin:7px 0;align-items:flex-start}
+    .check{flex:0 0 auto;font-size:18px;line-height:1}
+
+    .rounded-img{border-radius:14px;overflow:hidden;margin-left:auto;margin-right:auto;box-shadow:var(--shadow)}
+    .hero-proof{width:100%;max-width:350px;border:3px solid #d9d9d9;border-radius:15px}
+    .chat-proof{max-width:325px;border-radius:14px;margin-top:28px}
+    .pain-img{max-width:340px;border-radius:14px;margin-top:30px}
+
+    .callout-red{
+      background:#aa150d;
+      border-radius:11px;
+      padding:30px 22px;
+      margin:28px auto 34px;
+      max-width:330px;
+      text-align:center;
+      box-shadow:var(--shadow);
+    }
+    .warning-icon{width:126px;margin:0 auto 22px}
+    .callout-red h3{font-size:25px;margin:0 0 20px}
+    .callout-red p{font-size:22px;line-height:1.28;margin:0;font-weight:700}
+
+    .step-card{
+      background:linear-gradient(135deg,#fff 0%,#f4f4f4 52%,#bdbdbd 100%);
+      color:#090909;
+      border-radius:12px;
+      padding:26px 22px 22px;
+      max-width:330px;
+      margin:28px auto;
+      text-align:left;
+      box-shadow:var(--shadow);
+    }
+    .step-card .step{font-size:25px;font-weight:500;margin:0 0 8px}
+    .step-card h3{font-size:28px;line-height:1.12;margin:0 0 18px;letter-spacing:-.5px}
+    .step-card p{font-size:18px;line-height:1.37;font-weight:500;margin:0 0 22px;color:#111}
+    .step-card img{border-radius:10px;width:100%}
+    .coffee{font-size:78px;line-height:1;margin:18px auto 30px;text-align:center;text-shadow:0 8px 20px rgba(0,0,0,.25)}
+
+    .benefit-card{
+      border-radius:12px;
+      padding:25px 24px;
+      margin:24px auto;
+      max-width:330px;
+      display:grid;
+      grid-template-columns:95px 1fr;
+      gap:16px;
+      align-items:center;
+      text-align:left;
+    }
+    .benefit-card.dark-card{background:#242424;color:#fff}
+    .benefit-card.light-card{background:#eee;color:#111}
+    .benefit-card img{width:82px;border-radius:50%}
+    .benefit-card h3{grid-column:1/-1;text-align:center;margin:0 0 8px;font-size:26px;line-height:1.12;color:#d7d7d7}
+    .benefit-card.light-card h3{color:#777}
+    .benefit-card p{margin:0;font-size:19px;line-height:1.42;font-weight:600}
+
+    .product-card{
+      background:#fff;
+      color:#111;
+      border-radius:12px;
+      padding:24px 20px 28px;
+      margin:26px auto;
+      max-width:330px;
+      text-align:center;
+      box-shadow:var(--shadow);
+    }
+    .product-card img{width:245px;border-radius:8px;margin:0 auto 20px}
+    .product-card h3{font-size:26px;line-height:1.07;margin:0 0 14px;color:#1e83ff;letter-spacing:.2px}
+    .product-card h4{font-size:20px;line-height:1.18;margin:0 0 20px}
+    .product-card p{font-size:17px;line-height:1.33;font-weight:700;margin:0;color:#222}
+
+    .bonus-badge{width:110px;margin:18px auto 24px}
+    .bonus-card{
+      background:#222;
+      color:#f2f2f2;
+      border-radius:10px;
+      max-width:325px;
+      margin:26px auto;
+      padding:24px 18px 26px;
+      text-align:center;
+      box-shadow:var(--shadow);
+    }
+    .bonus-card img{width:230px;margin:0 auto 22px;border-radius:8px}
+    .bonus-card h3{font-size:24px;margin:0 0 18px;line-height:1.12}
+    .bonus-card p{font-size:17px;line-height:1.38;font-weight:600;margin:0;color:#e6e6e6}
+
+    .for-you-list{max-width:345px;margin:26px auto;font-size:18px;line-height:1.35;text-align:left;color:#f4f4f4}
+    .for-you-list li{margin:15px 0;display:flex;gap:10px;align-items:flex-start}
+    .problem-img{max-width:360px;margin:24px auto 28px;border-radius:10px}
+
+    .chat-section img{max-width:350px;margin:18px auto 0;border-radius:14px}
+    .recap-box{background:#000;color:#fff;border-radius:4px;padding:24px 16px;margin:24px auto 28px;max-width:350px;text-align:center}
+    .recap-box .logo{width:120px;margin-bottom:0}
+    .value-table{
+      background:#e8e8e8;
+      color:#555;
+      border-radius:7px;
+      padding:12px 12px;
+      max-width:382px;
+      margin:0 auto 24px;
+    }
+    .value-row{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid #d0d0d0;font-size:15px;line-height:1.2;text-align:left}
+    .value-row:last-child{border-bottom:0}
+    .value-row span:first-child{color:#666}.value-row b{white-space:nowrap;color:#555}
+    .black-banner{background:#000;color:#fff;border-radius:4px;padding:18px 18px;margin:22px auto;max-width:382px;text-align:center;font-size:22px;line-height:1.15}
+    .offer-card{
+      background:#fff;
+      color:#111;
+      border-radius:12px;
+      padding:22px 18px 24px;
+      max-width:330px;
+      margin:22px auto;
+      text-align:center;
+      box-shadow:0 25px 55px rgba(0,0,0,.28);
+    }
+    .bundle-img{width:315px;margin:0 auto 20px;border-radius:8px}
+    .price-small{font-size:22px;font-weight:500;color:#6b3f3f;margin:10px 0 0}
+    .price{font-size:66px;line-height:.95;color:#15951e;margin:8px 0 8px;font-weight:900;letter-spacing:-3px}
+    .one-time{font-size:20px;margin:0 0 20px}
+    .cta{
+      display:block;
+      width:100%;
+      max-width:315px;
+      margin:18px auto;
+      background:#13a51f;
+      color:#fff;
+      border-radius:7px;
+      padding:18px 18px;
+      font-size:20px;
+      font-weight:900;
+      text-align:center;
+      box-shadow:0 12px 30px rgba(19,165,31,.28);
+      text-transform:uppercase;
+    }
+    .trust-row{display:flex;justify-content:space-around;gap:6px;color:#666;font-size:13px;line-height:1.08;margin-top:22px}
+    .trust-row div{width:32%}.trust-row .ico{font-size:24px;display:block;margin-bottom:8px;filter:grayscale(1)}
+
+    .access-card{
+      background:#fff;
+      color:#555;
+      border-radius:9px;
+      padding:25px 18px;
+      margin:20px auto;
+      max-width:385px;
+      text-align:center;
+      box-shadow:0 10px 25px rgba(0,0,0,.08);
+    }
+    .access-card h3{font-size:24px;line-height:1.12;margin:0 0 18px;color:#777}
+    .access-card p{font-size:17px;line-height:1.35;margin:0;font-weight:700;color:#444}
+
+    .creator-img{width:100%;margin:0 auto;box-shadow:none}
+    .option-card{border-radius:8px;padding:28px 20px;margin:22px auto;max-width:380px;text-align:center}
+    .option-bad{background:#fff0f3}.option-good{background:#ecfff8}
+    .option-card h3{font-size:29px;margin:0 0 24px}.option-card h4{font-size:24px;margin:0 0 22px}
+    .option-card p{font-size:22px;line-height:1.3;color:#666;margin:0;font-weight:500}
+    .path-line{font-size:24px;line-height:1.15;margin:30px auto 22px;color:#5b5b5b;max-width:370px}
+
+    .faq{background:#f7f7f7;color:#111;padding-top:54px}
+    .faq h2{text-align:left;max-width:382px;margin:0 auto 22px;font-size:28px;color:#666}
+    details{background:#fff;border:1px solid #ddd;border-radius:12px;max-width:382px;margin:10px auto;box-shadow:0 5px 18px rgba(0,0,0,.05);overflow:hidden}
+    summary{list-style:none;cursor:pointer;padding:18px 20px;font-size:17px;font-weight:900;display:flex;align-items:center;justify-content:space-between;gap:14px;text-align:left}
+    summary::-webkit-details-marker{display:none}
+    summary:after{content:"⌄";font-size:19px;color:#444;transition:transform .2s}
+    details[open] summary:after{transform:rotate(180deg)}
+    details p{margin:0;padding:0 20px 18px;color:#555;font-size:15px;font-weight:600;line-height:1.45;text-align:left}
+    footer{background:#999;color:#5e5e5e;padding:34px 22px 40px;text-align:center;font-weight:800}
+    footer .links{font-size:15px;margin-bottom:26px} footer p{font-size:14px;line-height:1.45;margin:14px auto;max-width:370px;text-align:left} footer .copyr{text-align:center;font-size:16px}
+
+    @media (min-width:431px){
+      body{background:#151515}
+      .page{max-width:430px}
+    }
+    @media (max-width:360px){
+      section{padding-left:16px;padding-right:16px}
+      .headline{font-size:26px}.headline-lg{font-size:31px}.subhead{font-size:20px}
+      .benefit-card{grid-template-columns:76px 1fr;padding:22px 18px}.benefit-card img{width:68px}.benefit-card p{font-size:17px}
+      .product-card,.step-card,.bonus-card,.offer-card{max-width:100%}
+    }
+  
+    .option-bad{background:#f6dfe4;border:1px solid #efb9c4}
+    .option-good{background:#ddf4e3;border:1px solid #b8e8c7}
+    footer{background:#000;color:#777;padding:22px 22px 24px;text-align:center;font-weight:600}
+    footer .links{font-size:11px;margin-bottom:12px;color:#707070;letter-spacing:.2px}
+    footer p{font-size:10px;line-height:1.5;margin:8px auto;max-width:365px;text-align:center;color:#777;font-weight:600}
+    footer .copyr{font-size:10px;color:#888}
+    .simple-carousel-wrap{max-width:350px;margin:22px auto 0}
+    .simple-carousel{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;gap:14px;padding:0 4px 12px}
+    .simple-carousel::-webkit-scrollbar{display:none}
+    .simple-carousel img{flex:0 0 92%;width:92%;max-width:92%;scroll-snap-align:center;border-radius:16px;box-shadow:var(--shadow);background:transparent}
+    .simple-carousel.chat-variant img{flex-basis:88%;width:88%;max-width:88%;border-radius:18px}
+    .carousel-dots{display:flex;justify-content:center;gap:7px;margin-top:4px}
+    .carousel-dot{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.28);transition:.2s}
+    .carousel-dot.active{background:#fff;transform:scale(1.15)}
+    .dark .carousel-dot.active{background:#fff}
+    .dark .carousel-dot{background:rgba(255,255,255,.24)}
+    .light .carousel-dot{background:rgba(0,0,0,.18)}
+    .light .carousel-dot.active{background:#222}
+    .carousel-hint{font-size:12px;font-weight:700;color:#9c9c9c;margin-top:10px;letter-spacing:.2px}
+    .chat-section .headline-lg.red{margin-bottom:6px}
+    .faq details p{white-space:pre-line}
+
+  
+    .datein7-carousel .vhe-carousel-prev,.datein7-carousel .vhe-carousel-next{opacity:.92!important;visibility:visible!important}
+    .datein7-carousel .vhe-carousel-prev:active,.datein7-carousel .vhe-carousel-next:active{transform:translateY(-50%) scale(.96)!important}
+    .datein7-carousel .vhe-carousel-slide img{box-shadow:var(--shadow)}
+    @media(max-width:700px){.datein7-carousel{max-width:100%!important}.datein7-carousel .vhe-carousel-track{gap:0!important}.datein7-carousel .vhe-carousel-slide{flex:0 0 100%!important;min-width:100%!important}.datein7-carousel .vhe-carousel-prev,.datein7-carousel .vhe-carousel-next{width:36px!important;height:36px!important;font-size:26px!important}}
+
+  
+    .options-section{padding:42px 22px 52px!important;min-height:0!important;height:auto!important}
+    .options-section .headline-lg{margin:0 auto 28px!important}
+    .options-section .option-card{position:static!important;height:auto!important;min-height:0!important;padding:24px 20px 26px!important;margin:20px auto!important;overflow:hidden!important}
+    .options-section .option-card h3,
+    .options-section .option-card h4,
+    .options-section .option-card p,
+    .options-section .path-line,
+    .options-section .subhead,
+    .options-section .cta,
+    .options-section .offer-card{position:static!important;top:auto!important;left:auto!important}
+    .options-section .option-card h3{font-size:29px!important;margin:0 0 20px!important;line-height:1.1!important}
+    .options-section .option-card h4{font-size:24px!important;margin:0 0 18px!important;line-height:1.2!important}
+    .options-section .option-card p{font-size:21px!important;line-height:1.32!important;margin:0!important}
+    .option-bad{background:#f6dfe4!important;border:1px solid #efb9c4!important}
+    .option-good{background:#ddf4e3!important;border:1px solid #b8e8c7!important}
+    .faq{margin-top:0!important;padding-top:48px!important}
+
+  
+    /* V4: hero image edge-to-edge + no artificial editor/CSS border */
+    .hero-proof{
+      width:calc(100% + 44px)!important;
+      max-width:none!important;
+      margin-left:-22px!important;
+      margin-right:-22px!important;
+      border:0!important;
+      outline:0!important;
+      box-shadow:none!important;
+      border-radius:0!important;
+      background:transparent!important;
+    }
+    img.hero-proof.rounded-img{border:0!important;border-radius:0!important;box-shadow:none!important;background:transparent!important;}
+    [data-xforge-fullbleed="true"]{
+      width:calc(100% + 44px)!important;
+      max-width:none!important;
+      margin-left:-22px!important;
+      margin-right:-22px!important;
+      border:0!important;
+      outline:0!important;
+      box-shadow:none!important;
+      border-radius:0!important;
+      background:transparent!important;
+    }
+
+  
+/* pagespeed-safe-touch-targets */
+button[aria-label^="Go to carousel position"]{
+  min-width:24px!important;
+  min-height:24px!important;
+  padding:0!important;
+  touch-action:manipulation!important;
+}
+</style>
+<style id="vhe-export-responsive-style">html{background:#111}body{margin:0;overflow-x:hidden}.vhe-hidden{display:none!important}img,video{max-width:100%;height:auto}iframe{max-width:100%}@media(max-width:700px){body{width:100%!important;max-width:430px!important;margin:0 auto!important;overflow-x:hidden!important}.vhe-hide-mobile{display:none!important}img{height:auto!important;object-fit:contain}[data-vhe-mobile-font]{font-size:var(--vhe-mobile-font)!important}[data-vhe-mobile-line]{line-height:var(--vhe-mobile-line)!important}[data-vhe-mobile-color]{color:var(--vhe-mobile-color)!important}[data-vhe-mobile-border]{border-color:var(--vhe-mobile-border)!important}[data-vhe-mobile-radius]{border-radius:var(--vhe-mobile-radius)!important}[data-vhe-mobile-weight]{font-weight:var(--vhe-mobile-weight)!important}[data-vhe-mobile-font-family]{font-family:var(--vhe-mobile-font-family)!important}[data-vhe-mobile-style]{font-style:var(--vhe-mobile-style)!important}[data-vhe-mobile-align]{text-align:var(--vhe-mobile-align)!important}[data-vhe-mobile-width]{width:var(--vhe-mobile-width)!important;max-width:100%!important}[data-vhe-mobile-height]{height:var(--vhe-mobile-height)!important}[data-vhe-mobile-left]{left:var(--vhe-mobile-left)!important}[data-vhe-mobile-top]{top:var(--vhe-mobile-top)!important}[data-vhe-mobile-maxwidth]{max-width:var(--vhe-mobile-maxwidth)!important}[data-vhe-mobile-mt]{margin-top:var(--vhe-mobile-mt)!important}[data-vhe-mobile-mb]{margin-bottom:var(--vhe-mobile-mb)!important}[data-vhe-mobile-pt]{padding-top:var(--vhe-mobile-pt)!important}[data-vhe-mobile-pb]{padding-bottom:var(--vhe-mobile-pb)!important}.vhe-mobile-stack{display:block!important;grid-template-columns:1fr!important}.vhe-mobile-center{text-align:center!important;margin-left:auto!important;margin-right:auto!important}section{width:100%!important;max-width:430px!important;margin-left:auto!important;margin-right:auto!important}}@media(min-width:701px){.vhe-hide-desktop{display:none!important}}.vhe-faq-accordion{display:grid;gap:12px}.vhe-faq-item{background:#fff;color:#111;border:1px solid rgba(0,0,0,.12);border-radius:16px;overflow:hidden;box-shadow:0 8px 24px rgba(0,0,0,.08)}.vhe-faq-question{width:100%;border:0;background:#fff;color:inherit;padding:18px 20px;display:flex;justify-content:space-between;align-items:center;text-align:left;font-weight:900;font-size:16px;cursor:pointer}.vhe-faq-arrow{transition:transform .25s ease}.vhe-faq-item.vhe-open .vhe-faq-arrow{transform:rotate(180deg)}.vhe-faq-answer{display:grid;grid-template-rows:0fr;transition:grid-template-rows .28s ease}.vhe-faq-answer-inner{overflow:hidden}.vhe-faq-answer-inner p{padding:0 20px 18px;margin:0;line-height:1.55}.vhe-faq-item.vhe-open .vhe-faq-answer{grid-template-rows:1fr}@keyframes vhePulse{0%,100%{transform:scale(1)}50%{transform:scale(var(--vhe-anim-scale,1.04))}}@keyframes vheShake{0%,100%{transform:translateX(0)}25%{transform:translateX(calc(var(--vhe-anim-shake,4px)*-1))}75%{transform:translateX(var(--vhe-anim-shake,4px))}}.vhe-anim-pulse{animation:vhePulse 1.3s infinite ease-in-out}.vhe-anim-shake{animation:vheShake .55s infinite ease-in-out}
+/* HTML Editor carousel export fix */
+.vhe-review-carousel{
+  width:100%!important;
+  box-sizing:border-box!important;
+}
+.vhe-review-carousel .vhe-carousel-track{
+  display:flex!important;
+  gap:var(--vhe-carousel-gap,18px)!important;
+  user-select:none!important;
+}
+.vhe-review-carousel .vhe-carousel-slide{
+  flex:0 0 var(--vhe-carousel-desktop-slide,320px)!important;
+  min-width:var(--vhe-carousel-desktop-slide,320px)!important;
+  box-sizing:border-box!important;
+  position:relative!important;
+}
+.vhe-review-carousel .vhe-carousel-slide > span{
+  display:none!important;
+}
+.vhe-review-carousel .vhe-carousel-slide img{
+  width:100%!important;
+  height:auto!important;
+  display:block!important;
+  -webkit-user-drag:none!important;
+  user-select:none!important;
+}
+.vhe-review-carousel .vhe-carousel-viewport{
+  touch-action:pan-y!important;
+  cursor:grab!important;
+}
+@media(max-width:700px){
+  .vhe-review-carousel{
+    max-width:min(100%,430px)!important;
+    width:100%!important;
+  }
+  .vhe-review-carousel .vhe-carousel-shell{
+    padding:0!important;
+    background:transparent!important;
+    box-shadow:none!important;
+    border-radius:0!important;
+  }
+  .vhe-review-carousel .vhe-carousel-viewport{
+    border-radius:0!important;
+  }
+  .vhe-review-carousel .vhe-carousel-track{
+    gap:0!important;
+  }
+  .vhe-review-carousel .vhe-carousel-slide{
+    flex:0 0 100%!important;
+    min-width:100%!important;
+  }
+  .vhe-review-carousel .vhe-carousel-slide img{
+    border-radius:0!important;
+  }
+}
+
+/* Transparent image/carousel fix */
+.vhe-review-carousel,
+.vhe-review-carousel .vhe-carousel-shell,
+.vhe-review-carousel .vhe-carousel-viewport,
+.vhe-review-carousel .vhe-carousel-track,
+.vhe-review-carousel .vhe-carousel-slide{
+  background:transparent!important;
+}
+.vhe-review-carousel .vhe-carousel-shell{
+  box-shadow:none!important;
+}
+.vhe-review-carousel .vhe-carousel-slide img{
+  background:transparent!important;
+}
+
+/* transparent PNG carousel fix */
+.vhe-review-carousel,
+.vhe-review-carousel .vhe-carousel-shell,
+.vhe-review-carousel .vhe-carousel-viewport,
+.vhe-review-carousel .vhe-carousel-track,
+.vhe-review-carousel .vhe-carousel-slide{
+  background:transparent!important;
+}
+.vhe-review-carousel .vhe-carousel-shell{
+  background:transparent!important;
+  box-shadow:none!important;
+}
+.vhe-review-carousel .vhe-carousel-slide img{
+  background:transparent!important;
+}
+</style><style id="vhe-full-bleed-export-style">
+/* Full-width section background fix */
+html, body{
+  margin:0!important;
+  width:100%!important;
+  min-width:100%!important;
+  overflow-x:hidden!important;
+}
+body > section,
+body > header,
+body > footer,
+body > main,
+body > article,
+body > div.vhe-page-section,
+section,
+header,
+footer{
+  box-sizing:border-box!important;
+  width:100%!important;
+  max-width:none!important;
+  margin-left:0!important;
+  margin-right:0!important;
+  background-clip:border-box!important;
+}
+.vhe-inner-container,
+.vhe-content-container{
+  box-sizing:border-box!important;
+  max-width:var(--vhe-content-max,1100px);
+  margin-left:auto!important;
+  margin-right:auto!important;
+}
+</style><style id="vhe-hard-full-bleed-export-style">
+/* Hard full-bleed background fix - removes side bars */
+html,
+body{
+  margin:0!important;
+  padding:0!important;
+  width:100%!important;
+  max-width:100%!important;
+  min-width:0!important;
+  overflow-x:hidden!important;
+}
+body{
+  position:relative!important;
+}
+body > section,
+body > header,
+body > footer,
+body > main,
+body > article,
+body > .section,
+body > .vhe-page-section,
+body > [data-section],
+body > [data-vhe-section],
+body > [class*="section"],
+body > [class*="hero"],
+body > [class*="block"]{
+  box-sizing:border-box!important;
+  width:100vw!important;
+  min-width:100vw!important;
+  max-width:100vw!important;
+  margin-left:calc(50% - 50vw)!important;
+  margin-right:calc(50% - 50vw)!important;
+  background-clip:border-box!important;
+}
+@supports (width: 100dvw){
+  body > section,
+  body > header,
+  body > footer,
+  body > main,
+  body > article,
+  body > .section,
+  body > .vhe-page-section,
+  body > [data-section],
+  body > [data-vhe-section],
+  body > [class*="section"],
+  body > [class*="hero"],
+  body > [class*="block"]{
+    width:100dvw!important;
+    min-width:100dvw!important;
+    max-width:100dvw!important;
+    margin-left:calc(50% - 50dvw)!important;
+    margin-right:calc(50% - 50dvw)!important;
+  }
+}
+.vhe-inner-container,
+.vhe-content-container,
+.container,
+.content-container{
+  box-sizing:border-box!important;
+  max-width:var(--vhe-content-max,1100px);
+  margin-left:auto!important;
+  margin-right:auto!important;
+}
+</style><style id="vhe-carousel-swipe-lock-export-style">
+/* Carousel swipe lock fix */
+.vhe-review-carousel .vhe-carousel-viewport{
+  touch-action:pan-y!important;
+  overscroll-behavior:auto!important;
+}
+.vhe-review-carousel.is-horizontal-swiping,
+.vhe-review-carousel.is-horizontal-swiping *{
+  touch-action:none!important;
+}
+</style><style id="vhe-device-layout-export-style">
+/* Device-specific layout separation */
+@media(max-width:700px){
+  [data-vhe-mobile-font]{font-size:var(--vhe-mobile-font)!important}
+  [data-vhe-mobile-line]{line-height:var(--vhe-mobile-line)!important}
+  [data-vhe-mobile-color]{color:var(--vhe-mobile-color)!important}
+  [data-vhe-mobile-border]{border-color:var(--vhe-mobile-border)!important}
+  [data-vhe-mobile-radius]{border-radius:var(--vhe-mobile-radius)!important}
+  [data-vhe-mobile-weight]{font-weight:var(--vhe-mobile-weight)!important}
+  [data-vhe-mobile-font-family]{font-family:var(--vhe-mobile-font-family)!important}
+  [data-vhe-mobile-style]{font-style:var(--vhe-mobile-style)!important}
+  [data-vhe-mobile-align]{text-align:var(--vhe-mobile-align)!important}
+  [data-vhe-mobile-width]{width:var(--vhe-mobile-width)!important}
+  [data-vhe-mobile-height]{height:var(--vhe-mobile-height)!important}
+  [data-vhe-mobile-maxwidth]{max-width:var(--vhe-mobile-maxwidth)!important}
+  [data-vhe-mobile-left]{left:var(--vhe-mobile-left)!important}
+  [data-vhe-mobile-top]{top:var(--vhe-mobile-top)!important}
+  [data-vhe-mobile-mt]{margin-top:var(--vhe-mobile-mt)!important}
+  [data-vhe-mobile-mb]{margin-bottom:var(--vhe-mobile-mb)!important}
+  [data-vhe-mobile-pt]{padding-top:var(--vhe-mobile-pt)!important}
+  [data-vhe-mobile-pb]{padding-bottom:var(--vhe-mobile-pb)!important}
+}
+</style><style id="vhe-carousel-wheel-passthrough-export-style">
+/* Carousel vertical wheel passthrough fix */
+.vhe-review-carousel .vhe-carousel-viewport{
+  overscroll-behavior:auto!important;
+}
+</style><style id="vhe-device-gradient-bg-export-style">
+
+/* Real device-specific background/gradient separation */
+html[data-vhe-edit-mode="desktop"] [data-vhe-desktop-bg],
+body[data-vhe-edit-mode="desktop"] [data-vhe-desktop-bg]{
+  background:var(--vhe-desktop-bg)!important;
+}
+html[data-vhe-edit-mode="mobile"] [data-vhe-mobile-bg],
+body[data-vhe-edit-mode="mobile"] [data-vhe-mobile-bg]{
+  background:var(--vhe-mobile-bg)!important;
+}
+@media(min-width:701px){
+  [data-vhe-desktop-bg]{background:var(--vhe-desktop-bg)!important}
+}
+@media(max-width:700px){
+  [data-vhe-mobile-bg]{background:var(--vhe-mobile-bg)!important}
+}
+
+</style><style id="vhe-real-device-bg-export-style">
+/* Exported device-specific background/gradient separation */
+@media(min-width:701px){
+  [data-vhe-desktop-bg]{background:var(--vhe-desktop-bg)!important}
+}
+@media(max-width:700px){
+  [data-vhe-mobile-bg]{background:var(--vhe-mobile-bg)!important}
+}
+</style>
+<style id="datein7-v5-stability-fixes">
+  /* V5 editor-stable fixes: no fake frames, no forced section heights in the problem areas */
+  .hero-proof{
+    border:0!important;
+    outline:0!important;
+    box-shadow:none!important;
+    border-radius:0!important;
+    background:transparent!important;
+    width:100vw!important;
+    max-width:none!important;
+    margin-left:calc(50% - 50vw)!important;
+    margin-right:calc(50% - 50vw)!important;
+    height:auto!important;
+    display:block!important;
+  }
+  .product-showcase,
+  .bonus-showcase{
+    height:auto!important;
+    min-height:0!important;
+    overflow:visible!important;
+  }
+  .product-showcase *,
+  .bonus-showcase *{
+    top:auto!important;
+    left:auto!important;
+  }
+  .product-card,
+  .bonus-card{
+    overflow:visible!important;
+    height:auto!important;
+    min-height:0!important;
+  }
+  .product-card img,
+  .bonus-card img{
+    max-width:100%!important;
+    height:auto!important;
+    object-fit:contain!important;
+    background:transparent!important;
+  }
+  .product-card img{width:min(275px,100%)!important;}
+  .bonus-card img{width:min(245px,100%)!important;}
+</style>
+<script id="vhe-faq-accordion-script">(function(){if(window.__vheFaqAccordion)return;window.__vheFaqAccordion=true;document.addEventListener("click",function(e){var btn=e.target.closest&&e.target.closest(".vhe-faq-question");if(!btn)return;var item=btn.closest(".vhe-faq-item");var acc=btn.closest(".vhe-faq-accordion");if(!item||!acc)return;e.preventDefault();var was=item.classList.contains("vhe-open");acc.querySelectorAll(".vhe-faq-item.vhe-open").forEach(function(x){if(x!==item)x.classList.remove("vhe-open")});if(was)item.classList.remove("vhe-open");else item.classList.add("vhe-open");});})();</script></head>
+<body class="" style="margin: 0px; padding: 0px; width: 100%; max-width: 100%; overflow-x: hidden; position: relative;">
+<main class="page" style="box-sizing: border-box; width: 100vw; min-width: 100vw; max-width: 100vw; margin-left: calc(50% - 50vw); margin-right: calc(50% - 50vw); background-clip: border-box;">
+<section class="black center">
+<img alt="DATE IN 7 logo" class="logo" decoding="async" fetchpriority="high" height="180" src="assets/image-1.webp" width="320"/>
+<h1 class="headline">Get the kind of dates you always wanted <span class="blue">in just 7 days</span>, even if dating apps <span class="red">never worked for you before.</span></h1>
+<h2 class="subhead">Built for men who:</h2>
+<ul class="check-list">
+<li><span class="check">✅</span><span>Open dating apps already expecting disappointment.</span></li>
+<li class=""><span class="check">✅</span><span>Get matched, then rejected with silence.</span></li>
+<li><span class="check">✅</span><span class="">Keep wondering what killed the chance this time.</span></li>
+</ul>
+<img alt="From being ignored to a real date" class="hero-proof rounded-img" data-xforge-fullbleed="true" decoding="async" fetchpriority="high" height="587" loading="eager" src="assets/image-2.webp" style="width:calc(100% + 44px)!important;max-width:none!important;margin-left:-22px!important;margin-right:-22px!important;border:0!important;outline:0!important;box-shadow:none!important;border-radius:0!important;background:transparent!important;" width="860"/>
+</section>
+<section class="dark center section-tight">
+<h2 class="headline"><span class="red">See how men went from feeling invisible on dating apps</span> to putting <span class="blue">real dates on the calendar</span> after using</h2>
+<img alt="DATE IN 7 logo" class="logo-wide" decoding="async" height="214" loading="lazy" src="assets/image-3.webp" width="380"/>
+<div class="vhe-review-carousel datein7-carousel proof-carousel" data-xforge-component="carousel" data-xforge-name="Hero success proof carousel" style="max-width:350px;width:100%;margin:22px auto 0;position:relative;--vhe-carousel-desktop-slide:320px;--vhe-carousel-gap:14px;background:transparent">
+<div class="vhe-carousel-shell" style="position:relative;background:transparent;box-shadow:none;border-radius:16px;overflow:hidden">
+<div class="vhe-carousel-viewport" style="overflow: hidden; border-radius: 16px; touch-action: pan-y; cursor: grab; background: transparent; overscroll-behavior: auto;">
+<div class="vhe-carousel-track" data-xforge-carousel-track="true" style="display: flex; gap: 14px; transition: none; will-change: transform; background: transparent; transform: translateX(0px);">
+<div class="vhe-carousel-slide" data-xforge-slide="true" style="min-width:100%;position:relative;background:transparent"><img alt="Success proof conversation 1" decoding="async" height="1244" loading="lazy" src="assets/image-4.webp" style="width:100%;height:auto;display:block;border-radius:16px;background:transparent" width="700"/></div>
+<div class="vhe-carousel-slide" data-xforge-slide="true" style="min-width:100%;position:relative;background:transparent"><img alt="Success proof conversation 2" decoding="async" height="1244" loading="lazy" src="assets/image-5.webp" style="width:100%;height:auto;display:block;border-radius:16px;background:transparent" width="700"/></div>
+<div class="vhe-carousel-slide" data-xforge-slide="true" style="min-width:100%;position:relative;background:transparent"><img alt="Success proof conversation 3" decoding="async" height="1244" loading="lazy" src="assets/image-6.webp" style="width:100%;height:auto;display:block;border-radius:16px;background:transparent" width="700"/></div>
+<div class="vhe-carousel-slide" data-xforge-slide="true" style="min-width:100%;position:relative;background:transparent"><img alt="Success proof conversation 4" decoding="async" height="1244" loading="lazy" src="assets/image-7.webp" style="width:100%;height:auto;display:block;border-radius:16px;background:transparent" width="700"/></div>
+<div class="vhe-carousel-slide" data-xforge-slide="true" style="min-width:100%;position:relative;background:transparent"><img alt="Success proof conversation 5" decoding="async" height="1244" loading="lazy" src="assets/image-8.webp" style="width:100%;height:auto;display:block;border-radius:16px;background:transparent" width="700"/></div>
+<div class="vhe-carousel-slide" data-xforge-slide="true" style="min-width:100%;position:relative;background:transparent"><img alt="Success proof conversation 6" decoding="async" height="1244" loading="lazy" src="assets/image-9.webp" style="width:100%;height:auto;display:block;border-radius:16px;background:transparent" width="700"/></div>
+</div>
+</div>
+<button aria-label="Previous image" class="vhe-carousel-prev" style="position:absolute;left:10px;top:50%;transform:translateY(-50%);width:38px;height:38px;border-radius:999px;border:1px solid rgba(255,255,255,.25);background:rgba(0,0,0,.58);color:white;font-size:28px;line-height:1;z-index:4;display:flex;align-items:center;justify-content:center" type="button">‹</button>
+<button aria-label="Next image" class="vhe-carousel-next" style="position:absolute;right:10px;top:50%;transform:translateY(-50%);width:38px;height:38px;border-radius:999px;border:1px solid rgba(255,255,255,.25);background:rgba(0,0,0,.58);color:white;font-size:28px;line-height:1;z-index:4;display:flex;align-items:center;justify-content:center" type="button">›</button>
+</div>
+<div class="vhe-carousel-dots" style="display:flex;justify-content:center;gap:8px;padding:12px 0 0"><button aria-label="Go to carousel position 1" data-i="0" style="width:28px;height:8px;border-radius:999px;border:0;background:#f5d45c;padding:0;cursor:pointer;transition:all .2s ease" type="button"></button><button aria-label="Go to carousel position 2" data-i="1" style="width:8px;height:8px;border-radius:999px;border:0;background:rgba(255,255,255,.28);padding:0;cursor:pointer;transition:all .2s ease" type="button"></button><button aria-label="Go to carousel position 3" data-i="2" style="width:8px;height:8px;border-radius:999px;border:0;background:rgba(255,255,255,.28);padding:0;cursor:pointer;transition:all .2s ease" type="button"></button><button aria-label="Go to carousel position 4" data-i="3" style="width:8px;height:8px;border-radius:999px;border:0;background:rgba(255,255,255,.28);padding:0;cursor:pointer;transition:all .2s ease" type="button"></button><button aria-label="Go to carousel position 5" data-i="4" style="width:8px;height:8px;border-radius:999px;border:0;background:rgba(255,255,255,.28);padding:0;cursor:pointer;transition:all .2s ease" type="button"></button><button aria-label="Go to carousel position 6" data-i="5" style="width:8px;height:8px;border-radius:999px;border:0;background:rgba(255,255,255,.28);padding:0;cursor:pointer;transition:all .2s ease" type="button"></button></div>
+<div class="carousel-hint">Swipe or tap the arrows to see more</div>
+</div>
+</section>
+<section class="black center" style="overflow: visible !important;">
+<h2 class="headline" data-vhe-mobile-left="true" data-vhe-mobile-top="true" style="--vhe-mobile-left: 0px; position: relative; --vhe-mobile-top: -10px;">You are tired of opening <span class="red">Tinder</span>, swiping again, and still <span class="gold">seeing nothing turn into a real date.</span></h2>
+<p class="subhead" data-vhe-mobile-left="true" data-vhe-mobile-top="true" style="--vhe-mobile-left: 0px; position: relative; --vhe-mobile-top: -15px;">That is why you think:</p>
+<img alt="Common dating app doubts" class="pain-img" data-vhe-mobile- data-vhe-mobile- decoding="async" height="649" loading="lazy" src="assets/image-10.webp" style="box-sizing: border-box; border: 0px !important; outline: 0px !important; box-shadow: none !important; background: transparent !important; border-radius: 0px !important; display: block !important; position: relative !important; object-fit: contain !important; top: auto !important; left: auto !important; width: 100vw !important; max-width: none !important; height: auto !important; margin-left: calc(50% - 50vw) !important; margin-right: calc(50% - 50vw) !important; --vhe-mobile-width: 100vw; --vhe-mobile-height: auto;" width="760"/>
+</section>
+<section class="black center">
+<h2 class="headline-lg" data-vhe-mobile-left="true" data-vhe-mobile-top="true" style="--vhe-mobile-left: 0px; position: relative; --vhe-mobile-top: -68px;">I know...</h2>
+<p class="headline" data-vhe-mobile-left="true" data-vhe-mobile-top="true" style="font-weight: 500; --vhe-mobile-left: 0px; position: relative; --vhe-mobile-top: -53px;">You are tired of opening <span class="red">Tinder</span> and feeling like <span class="red">nothing is moving forward.</span></p>
+<h2 class="headline-lg" data-vhe-mobile-left="true" data-vhe-mobile-top="true" style="--vhe-mobile-left: 0px; position: relative; --vhe-mobile-top: -42px;">Am I right?</h2>
+<div class="callout-red">
+<img alt="Warning icon" class="warning-icon" decoding="async" height="220" loading="lazy" src="assets/image-11.webp" width="220"/>
+<h3>Am I right?</h3>
+<p class="" data-vhe-mobile- data-vhe-mobile- style="box-sizing: border-box; --vhe-mobile-width: 313px; --vhe-mobile-height: 141px;">If dating apps were already <span class="gold">leading to real dates</span> on your calendar, you would not be here reading this, right?</p>
+</div>
+<p class="headline" style="font-weight:500;margin-bottom:0">If your answer is YES,</p>
+<img alt="DATE IN 7 logo" class="logo-wide" decoding="async" height="214" loading="lazy" src="assets/image-12.webp" width="380"/>
+<p class="headline" data-vhe-mobile-font="true" data-vhe-mobile-line="true" style="font-weight: 500; margin-bottom: 0px; --vhe-mobile-font: 45px; --vhe-mobile-line: 1.1; font-style: normal;">is for you.</p>
+</section>
+<section class="red-bg center" data-vhe-mobile- data-vhe-mobile- style="box-sizing: border-box; --vhe-mobile-width: 390px; --vhe-mobile-height: 1887px;">
+<h2 class="headline-lg" data-vhe-mobile- data-vhe-mobile-left="true" data-vhe-mobile-top="true" data-vhe-mobile- style="box-sizing: border-box; --vhe-mobile-width: 308px; --vhe-mobile-height: 110px; --vhe-mobile-left: 19px; position: relative; --vhe-mobile-top: -34px;">3 Steps From <span class="gold">Invisible Profile</span> To Coffee With Her</h2>
+<div class="coffee" data-vhe-mobile- data-vhe-mobile-left="true" data-vhe-mobile-top="true" data-vhe-mobile- style="box-sizing: border-box; --vhe-mobile-width: 354px; --vhe-mobile-height: 72px; --vhe-mobile-left: 0px; position: relative; --vhe-mobile-top: -46px;">☕</div>
+<article class="step-card" data-vhe-mobile-left="true" data-vhe-mobile-top="true" style="--vhe-mobile-left: 0px; position: relative; --vhe-mobile-top: -40px;">
+<p class="step">Step 1:</p>
+<h3>Make your profile worth stopping for</h3>
+<p>Learn how to show your best angle, vibe, and life clearly so she has a real reason to stop, look, and <b>swipe right.</b></p>
+<img alt="Dating profile on a phone" decoding="async" height="540" loading="lazy" src="assets/image-13.webp" width="720"/>
+</article>
+<article class="step-card" data-vhe-mobile-left="true" data-vhe-mobile-top="true" style="--vhe-mobile-left: 0px; position: relative; --vhe-mobile-top: -37px;">
+<p class="step">Step 2:</p>
+<h3>Send messages she wants to answer</h3>
+<p>Use simple message formulas that make the conversation feel <b>easy to start</b>, natural, and different from every other guy.</p>
+<img alt="Woman smiling while texting" decoding="async" height="540" loading="lazy" src="assets/image-14.webp" width="720"/>
+</article>
+<article class="step-card mb-none" data-vhe-mobile-left="true" data-vhe-mobile-top="true" style="--vhe-mobile-left: 0px; position: relative; --vhe-mobile-top: -27px;">
+<p class="step">Step 3:</p>
+<h3>Make the date feel like the next obvious move</h3>
+<p>Move naturally from the app to a real-life meeting and keep the spark warm until <b>you are both laughing together at the table.</b></p>
+<img alt="Couple laughing on a date" decoding="async" height="540" loading="lazy" src="assets/image-15.webp" width="720"/>
+</article>
+</section>
+<section class="black center" data-vhe-mobile- data-vhe-mobile- style="box-sizing: border-box; --vhe-mobile-width: 390px; --vhe-mobile-height: 1707px;">
+<h2 class="headline-lg" data-vhe-mobile-left="true" data-vhe-mobile-top="true" style="--vhe-mobile-left: 0px; position: relative; --vhe-mobile-top: -37px;">With this step-by-step you will:</h2>
+<article class="benefit-card dark-card" data-vhe-mobile-left="true" data-vhe-mobile-top="true" style="--vhe-mobile-left: 0px; position: relative; --vhe-mobile-top: -35px;">
+<h3 class="">Get noticed for the right reasons:</h3>
+<img alt="Paper plane icon" class="" decoding="async" height="180" loading="lazy" src="assets/image-16.webp" style="border-radius: 0px;" width="180"/>
+<p>Build a profile that makes women stop, understand your vibe, and feel curious enough to match.</p>
+</article>
+<article class="benefit-card light-card" data-vhe-mobile-left="true" data-vhe-mobile-top="true" style="--vhe-mobile-left: 0px; position: relative; --vhe-mobile-top: -29px;">
+<h3 class="" style="color: rgb(36, 36, 36);">Know what to send first:</h3>
+<img alt="Warning icon" decoding="async" height="180" loading="lazy" src="assets/image-17.webp" width="180"/>
+<p>Use simple formulas to send first texts that make her smile and want to reply to you immediately.</p>
+</article>
+<article class="benefit-card dark-card" data-vhe-mobile-left="true" data-vhe-mobile-top="true" style="--vhe-mobile-left: 0px; position: relative; --vhe-mobile-top: -23px;">
+<h3>Turn the chat into a real plan:</h3>
+<img alt="Arrow icon" decoding="async" height="180" loading="lazy" src="assets/image-18.webp" width="180"/>
+<p>Know when to ask, what to say, and how to make the date feel like the obvious next step.</p>
+</article>
+<article class="benefit-card light-card" data-vhe-mobile-left="true" data-vhe-mobile-top="true" style="--vhe-mobile-left: 0px; position: relative; --vhe-mobile-top: -16px;">
+<h3 class="" style="color: rgb(34, 34, 34);">Stop wasting money on boosts:</h3>
+<img alt="Money icon" decoding="async" height="180" loading="lazy" src="assets/image-19.webp" width="180"/>
+<p>Fix the profile, photos, and messages first, so you are not paying apps to promote a broken setup.</p>
+</article>
+<article class="benefit-card dark-card mb-none" data-vhe-mobile-left="true" data-vhe-mobile-top="true" style="--vhe-mobile-left: 0px; position: relative; --vhe-mobile-top: -11px;">
+<h3>Finally know what you are doing:</h3>
+<img alt="Diamond icon" decoding="async" height="180" loading="lazy" src="assets/image-20.webp" width="180"/>
+<p>Stop feeling stuck and become the guy who finally has exciting plans for his Friday night.</p>
+</article>
+</section>
+<section class="dark center product-showcase" data-xforge-section="products">
+<h2 class="headline-lg" data-vhe-mobile-left="true" data-vhe-mobile-top="true" style="--vhe-mobile-left: 0px; position: relative; --vhe-mobile-top: -21px;">And there is more!</h2>
+<h3 class="subhead" data-vhe-mobile- data-vhe-mobile-left="true" data-vhe-mobile-top="true" data-vhe-mobile- style="box-sizing: border-box; --vhe-mobile-width: 281px; --vhe-mobile-height: 51px; --vhe-mobile-left: 0px; position: relative; --vhe-mobile-top: -27px;">See everything you will receive with</h3>
+<img alt="DATE IN 7 logo" class="logo-wide" data-vhe-mobile-left="true" data-vhe-mobile-top="true" decoding="async" height="214" loading="lazy" src="assets/image-21.webp" style="--vhe-mobile-left: 0px; position: relative; --vhe-mobile-top: -37px;" width="380"/>
+<article class="product-card" data-vhe-mobile-left="true" data-vhe-mobile-top="true" style="--vhe-mobile-left: 0px; position: relative; --vhe-mobile-top: -41px; overflow: visible !important;">
+<img alt="Swipe-Right Magnet cover" class="" data-vhe-mobile- data-vhe-mobile- decoding="async" height="680" loading="lazy" src="assets/image-22.webp" style="border: 0px !important; outline: 0px !important; box-shadow: none !important; background: transparent !important; border-radius: 0px !important; top: auto !important; left: auto !important; display: block !important; position: relative !important; width: 100vw !important; max-width: none !important; height: auto !important; margin-left: calc(50% - 50vw) !important; margin-right: calc(50% - 50vw) !important; object-fit: contain !important; --vhe-mobile-width: 100vw; --vhe-mobile-height: auto;" width="680"/>
+<h3 style="font-weight:900;">SWIPE-RIGHT MAGNET</h3>
+<h4>Build a profile she actually stops on.</h4>
+<p>Use this checklist to build a profile that makes her stop, notice you, and swipe right.</p>
+</article>
+<article class="product-card" style="overflow: visible !important;">
+<img alt="Hooks That Get Replies cover" class="" data-vhe-mobile- data-vhe-mobile- decoding="async" height="680" loading="lazy" src="assets/image-23.webp" style="border: 0px !important; outline: 0px !important; box-shadow: none !important; background: transparent !important; border-radius: 0px !important; top: auto !important; left: auto !important; display: block !important; position: relative !important; width: 100vw !important; max-width: none !important; height: auto !important; margin-left: calc(50% - 50vw) !important; margin-right: calc(50% - 50vw) !important; object-fit: contain !important; --vhe-mobile-width: 100vw; --vhe-mobile-height: auto;" width="680"/>
+<h3 style="font-weight:900;">HOOKS THAT GET REPLIES</h3>
+<h4>Send first messages she actually answers.</h4>
+<p>Send openers she cannot ignore and get the conversation moving fast.</p>
+</article>
+<article class="product-card" style="overflow: visible !important;">
+<img alt="Date-Getting Convos cover" class="" data-vhe-mobile- data-vhe-mobile- decoding="async" height="680" loading="lazy" src="assets/image-24.webp" style="border: 0px !important; outline: 0px !important; box-shadow: none !important; background: transparent !important; border-radius: 0px !important; top: auto !important; left: auto !important; display: block !important; position: relative !important; width: 100vw !important; max-width: none !important; height: auto !important; margin-left: calc(50% - 50vw) !important; margin-right: calc(50% - 50vw) !important; object-fit: contain !important; --vhe-mobile-width: 100vw; --vhe-mobile-height: auto;" width="680"/>
+<h3 style="font-weight:900;">DATE-GETTING CONVOS</h3>
+<h4>Turn replies into real date plans.</h4>
+<p>Use simple steps to move from texting to meeting for a drink.</p>
+</article>
+<article class="product-card" style="overflow: visible !important;">
+<img alt="The After-Yes Checklist cover" class="" data-vhe-mobile- data-vhe-mobile- decoding="async" height="680" loading="lazy" src="assets/image-25.webp" style="border: 0px !important; outline: 0px !important; box-shadow: none !important; background: transparent !important; border-radius: 0px !important; top: auto !important; left: auto !important; display: block !important; position: relative !important; width: 100vw !important; max-width: none !important; height: auto !important; margin-left: calc(50% - 50vw) !important; margin-right: calc(50% - 50vw) !important; object-fit: contain !important; --vhe-mobile-width: 100vw; --vhe-mobile-height: auto;" width="680"/>
+<h3 style="font-weight:900;">THE AFTER-YES CHECKLIST</h3>
+<h4>Know what to do after she says yes.</h4>
+<p>Know exactly how to set up the perfect first date so everything feels natural when you finally meet.</p>
+</article>
+<article class="product-card mb-none" style="overflow: visible !important;">
+<img alt="Pre-Date Warm-Up cover" class="" data-vhe-mobile- data-vhe-mobile- decoding="async" height="680" loading="lazy" src="assets/image-26.webp" style="border: 0px !important; outline: 0px !important; box-shadow: none !important; background: transparent !important; border-radius: 0px !important; top: auto !important; left: auto !important; display: block !important; position: relative !important; width: 100vw !important; max-width: none !important; height: auto !important; margin-left: calc(50% - 50vw) !important; margin-right: calc(50% - 50vw) !important; object-fit: contain !important; --vhe-mobile-width: 100vw; --vhe-mobile-height: auto;" width="680"/>
+<h3 style="font-weight:900;">PRE-DATE WARM-UP</h3>
+<h4>Make her look forward to seeing you.</h4>
+<p>Keep the vibe warm before the date. Make her look forward to seeing you.</p>
+</article>
+</section>
+<section class="gray center bonus-showcase" data-vhe-mobile- data-vhe-mobile- data-xforge-section="bonuses" style="box-sizing: border-box; --vhe-mobile-width: 390px; --vhe-mobile-height: 2307px;">
+<h2 class="headline-lg black-text" data-vhe-mobile-left="true" data-vhe-mobile-top="true" style="--vhe-mobile-left: 0px; position: relative; --vhe-mobile-top: -45px;">IT'S NOT OVER YET</h2>
+<p class="headline" data-vhe-mobile-font="true" data-vhe-mobile-left="true" data-vhe-mobile-line="true" data-vhe-mobile-top="true" style="font-weight: 500; color: rgb(254, 223, 48); --vhe-mobile-font: 41px; --vhe-mobile-line: 1.1; font-style: normal; --vhe-mobile-left: 0px; position: relative; --vhe-mobile-top: -45px;">You will also receive...</p>
+<img alt="Bonus badge" class="bonus-badge" data-vhe-mobile-left="true" data-vhe-mobile-top="true" decoding="async" height="220" loading="lazy" src="assets/image-27.webp" style="--vhe-mobile-left: 0px; position: relative; --vhe-mobile-top: -45px;" width="220"/>
+<article class="bonus-card" data-vhe-mobile-left="true" data-vhe-mobile-top="true" style="overflow: visible !important; --vhe-mobile-left: 0px; position: relative; --vhe-mobile-top: -45px;">
+<img alt="Asking Her Out Without Killing the Vibe cover" class="" data-vhe-mobile- data-vhe-mobile- decoding="async" height="680" loading="lazy" src="assets/image-28.webp" style="border: 0px !important; outline: 0px !important; box-shadow: none !important; background: transparent !important; border-radius: 0px !important; top: auto !important; left: auto !important; display: block !important; position: relative !important; width: 100vw !important; max-width: none !important; height: auto !important; margin-left: calc(50% - 50vw) !important; margin-right: calc(50% - 50vw) !important; object-fit: contain !important; --vhe-mobile-width: 100vw; --vhe-mobile-height: auto;" width="680"/>
+<h3>Know The Right Moment To Ask Her Out</h3>
+<p>See the simple signs that she is ready, then send a clear invite that turns the chat into a real date without killing the vibe.</p>
+</article>
+<article class="bonus-card" data-vhe-mobile-left="true" data-vhe-mobile-top="true" style="overflow: visible !important; --vhe-mobile-left: 0px; position: relative; --vhe-mobile-top: -45px;">
+<img alt="Calendar of Your 7-Day Dating App Fix cover" class="" data-vhe-mobile- data-vhe-mobile- decoding="async" height="680" loading="lazy" src="assets/image-29.webp" style="border: 0px !important; outline: 0px !important; box-shadow: none !important; background: transparent !important; border-radius: 0px !important; top: auto !important; left: auto !important; display: block !important; position: relative !important; width: 100vw !important; max-width: none !important; height: auto !important; margin-left: calc(50% - 50vw) !important; margin-right: calc(50% - 50vw) !important; object-fit: contain !important; --vhe-mobile-width: 100vw; --vhe-mobile-height: auto;" width="680"/>
+<h3>The Simple 7-Day Action Plan</h3>
+<p>Follow one simple step at a time, from building a magnetic profile to sending better messages and securing real dates.</p>
+</article>
+<article class="bonus-card mb-none" data-vhe-mobile-left="true" data-vhe-mobile-top="true" style="overflow: visible !important; --vhe-mobile-left: 0px; position: relative; --vhe-mobile-top: -45px;">
+<img alt="Handbook of Turning Dead Chats Into Live Conversations cover" class="" data-vhe-mobile- data-vhe-mobile- decoding="async" height="680" loading="lazy" src="assets/image-30.webp" style="border: 0px !important; outline: 0px !important; box-shadow: none !important; background: transparent !important; border-radius: 0px !important; top: auto !important; left: auto !important; display: block !important; position: relative !important; width: 100vw !important; max-width: none !important; height: auto !important; margin-left: calc(50% - 50vw) !important; margin-right: calc(50% - 50vw) !important; object-fit: contain !important; --vhe-mobile-width: 100vw; --vhe-mobile-height: auto;" width="680"/>
+<h3>Bring Dead Chats Back To Life</h3>
+<p>Know what to send when she replies dry, disappears, or the conversation goes cold before you get the chance to ask her out.</p>
+</article>
+</section>
+<section class="dark center" data-vhe-mobile- data-vhe-mobile- style="box-sizing: border-box; --vhe-mobile-width: 390px; --vhe-mobile-height: 1044px; overflow: visible !important;">
+<img alt="DATE IN 7 logo" class="logo-wide" data-vhe-mobile-left="true" data-vhe-mobile-top="true" decoding="async" height="214" loading="lazy" src="assets/image-31.webp" style="--vhe-mobile-left: 0px; position: relative; --vhe-mobile-top: -23px;" width="380"/>
+<h2 class="subhead" data-vhe-mobile-left="true" data-vhe-mobile-top="true" style="--vhe-mobile-left: 0px; position: relative; --vhe-mobile-top: -28px;">IS FOR YOU IF:</h2>
+<ul class="for-you-list">
+<li><span class="check" data-vhe-mobile-left="true" data-vhe-mobile-top="true" style="--vhe-mobile-left: -20px; position: relative; --vhe-mobile-top: -22px;">✅</span><span class="" data-vhe-mobile-left="true" data-vhe-mobile-top="true" style="--vhe-mobile-left: -20px; position: relative; --vhe-mobile-top: -22px;">You open the app and nothing is really happening.</span></li>
+<li><span class="check" data-vhe-mobile-left="true" data-vhe-mobile-top="true" style="--vhe-mobile-left: -20px; position: relative; --vhe-mobile-top: -22px;">✅</span><span class="" data-vhe-mobile-left="true" data-vhe-mobile-top="true" style="--vhe-mobile-left: -20px; position: relative; --vhe-mobile-top: -22px;">You hate seeing a good match turn into silence.</span></li>
+<li class=""><span class="check" data-vhe-mobile-left="true" data-vhe-mobile-top="true" style="--vhe-mobile-left: -20px; position: relative; --vhe-mobile-top: -22px;">✅</span><span class="" data-vhe-mobile-left="true" data-vhe-mobile-top="true" style="--vhe-mobile-left: -20px; position: relative; --vhe-mobile-top: -22px;">You freeze when it is time to text or ask her out.</span></li>
+<li><span class="check" data-vhe-mobile-left="true" data-vhe-mobile-top="true" style="--vhe-mobile-left: -20px; position: relative; --vhe-mobile-top: -22px;">✅</span><span class="" data-vhe-mobile-left="true" data-vhe-mobile-top="true" style="--vhe-mobile-left: -20px; position: relative; --vhe-mobile-top: -22px;">You change the profile and still get the same silence.</span></li>
+<li><span class="check" data-vhe-mobile-left="true" data-vhe-mobile-top="true" style="--vhe-mobile-left: -20px; position: relative; --vhe-mobile-top: -22px;">✅</span><span class="" data-vhe-mobile-left="true" data-vhe-mobile-top="true" style="--vhe-mobile-left: -20px; position: relative; --vhe-mobile-top: -22px;">You want matches to finally become real dates.</span></li>
+</ul>
+<img alt="Dating app frustration loop" class="problem-img" data-vhe-mobile- data-vhe-mobile-left="true" data-vhe-mobile-top="true" data-vhe-mobile- decoding="async" height="649" loading="lazy" src="assets/image-32.webp" style="--vhe-mobile-width: 100vw; --vhe-mobile-height: auto; --vhe-mobile-left: 0px; --vhe-mobile-top: -40px; position: relative !important; border: 0px !important; outline: 0px !important; box-shadow: none !important; background: transparent !important; border-radius: 0px !important; top: auto !important; left: auto !important; display: block !important; width: 100vw !important; max-width: none !important; height: auto !important; margin-left: calc(50% - 50vw) !important; margin-right: calc(50% - 50vw) !important; object-fit: contain !important;" width="760"/>
+<h2 class="subhead" data-vhe-mobile-left="true" data-vhe-mobile-top="true" style="--vhe-mobile-left: 0px; position: relative; --vhe-mobile-top: 4px;">If you want a clear path from ignored profile to <span class="blue">real dates</span>... <span class="gold">DATE IN 7</span> is for you!</h2>
+</section>
+<section class="black center chat-section" data-vhe-mobile- data-vhe-mobile- style="box-sizing: border-box; --vhe-mobile-width: 390px; --vhe-mobile-height: 893px;">
+<h2 class="subhead" data-vhe-mobile- data-vhe-mobile-left="true" data-vhe-mobile-top="true" data-vhe-mobile- style="max-width: 350px; text-align: center; box-sizing: border-box; --vhe-mobile-width: 261px; --vhe-mobile-height: 51px; --vhe-mobile-left: 0px; position: relative; --vhe-mobile-top: -16px;">What Your Chats Can Look Like After</h2>
+<h2 aria-hidden="true" class="headline-lg red" data-vhe-layout-placeholder="true" style="font-size: 48px; max-width: 350px; visibility: hidden !important; pointer-events: none !important;">DATE IN 7</h2>
+<div class="vhe-review-carousel datein7-carousel chat-carousel" data-vhe-mobile-left="true" data-vhe-mobile-top="true" data-xforge-component="carousel" data-xforge-name="Example Tinder chats carousel" style="max-width: 360px; width: 100%; margin: 22px auto 0px; position: relative; --vhe-carousel-desktop-slide: 320px; --vhe-carousel-gap: 14px; background: transparent; --vhe-mobile-left: 0px; --vhe-mobile-top: -14px;">
+<div class="vhe-carousel-shell" style="position:relative;background:transparent;box-shadow:none;border-radius:16px;overflow:hidden">
+<div class="vhe-carousel-viewport" style="overflow: hidden; border-radius: 16px; touch-action: pan-y; cursor: grab; background: transparent; overscroll-behavior: auto;">
+<div class="vhe-carousel-track" data-xforge-carousel-track="true" style="display: flex; gap: 14px; transition: none; will-change: transform; background: transparent; transform: translateX(0px);">
+<div class="vhe-carousel-slide" data-xforge-slide="true" style="min-width:100%;position:relative;background:transparent"><img alt="Example dating app chat 1" decoding="async" height="1279" loading="lazy" src="assets/image-33.webp" style="width:100%;height:auto;display:block;border-radius:16px;background:transparent" width="720"/></div>
+<div class="vhe-carousel-slide" data-xforge-slide="true" style="min-width:100%;position:relative;background:transparent"><img alt="Example dating app chat 2" decoding="async" height="1279" loading="lazy" src="assets/image-34.webp" style="width:100%;height:auto;display:block;border-radius:16px;background:transparent" width="720"/></div>
+<div class="vhe-carousel-slide" data-xforge-slide="true" style="min-width:100%;position:relative;background:transparent"><img alt="Example dating app chat 3" decoding="async" height="1279" loading="lazy" src="assets/image-35.webp" style="width:100%;height:auto;display:block;border-radius:16px;background:transparent" width="720"/></div>
+<div class="vhe-carousel-slide" data-xforge-slide="true" style="min-width:100%;position:relative;background:transparent"><img alt="Example dating app chat 4" decoding="async" height="1279" loading="lazy" src="assets/image-36.webp" style="width:100%;height:auto;display:block;border-radius:16px;background:transparent" width="720"/></div>
+<div class="vhe-carousel-slide" data-xforge-slide="true" style="min-width:100%;position:relative;background:transparent"><img alt="Example dating app chat 5" decoding="async" height="1279" loading="lazy" src="assets/image-37.webp" style="width:100%;height:auto;display:block;border-radius:16px;background:transparent" width="720"/></div>
+<div class="vhe-carousel-slide" data-xforge-slide="true" style="min-width:100%;position:relative;background:transparent"><img alt="Example dating app chat 6" decoding="async" height="1279" loading="lazy" src="assets/image-38.webp" style="width:100%;height:auto;display:block;border-radius:16px;background:transparent" width="720"/></div>
+</div>
+</div>
+<button aria-label="Previous image" class="vhe-carousel-prev" style="position:absolute;left:10px;top:50%;transform:translateY(-50%);width:38px;height:38px;border-radius:999px;border:1px solid rgba(255,255,255,.25);background:rgba(0,0,0,.58);color:white;font-size:28px;line-height:1;z-index:4;display:flex;align-items:center;justify-content:center" type="button">‹</button>
+<button aria-label="Next image" class="vhe-carousel-next" style="position:absolute;right:10px;top:50%;transform:translateY(-50%);width:38px;height:38px;border-radius:999px;border:1px solid rgba(255,255,255,.25);background:rgba(0,0,0,.58);color:white;font-size:28px;line-height:1;z-index:4;display:flex;align-items:center;justify-content:center" type="button">›</button>
+</div>
+<div class="vhe-carousel-dots" style="display:flex;justify-content:center;gap:8px;padding:12px 0 0"><button aria-label="Go to carousel position 1" data-i="0" style="width:28px;height:8px;border-radius:999px;border:0;background:#f5d45c;padding:0;cursor:pointer;transition:all .2s ease" type="button"></button><button aria-label="Go to carousel position 2" data-i="1" style="width:8px;height:8px;border-radius:999px;border:0;background:rgba(255,255,255,.28);padding:0;cursor:pointer;transition:all .2s ease" type="button"></button><button aria-label="Go to carousel position 3" data-i="2" style="width:8px;height:8px;border-radius:999px;border:0;background:rgba(255,255,255,.28);padding:0;cursor:pointer;transition:all .2s ease" type="button"></button><button aria-label="Go to carousel position 4" data-i="3" style="width:8px;height:8px;border-radius:999px;border:0;background:rgba(255,255,255,.28);padding:0;cursor:pointer;transition:all .2s ease" type="button"></button><button aria-label="Go to carousel position 5" data-i="4" style="width:8px;height:8px;border-radius:999px;border:0;background:rgba(255,255,255,.28);padding:0;cursor:pointer;transition:all .2s ease" type="button"></button><button aria-label="Go to carousel position 6" data-i="5" style="width:8px;height:8px;border-radius:999px;border:0;background:rgba(255,255,255,.28);padding:0;cursor:pointer;transition:all .2s ease" type="button"></button></div>
+<div class="carousel-hint">Swipe or tap the arrows to see more</div>
+</div>
+<img alt="Image placeholder" class="" data-placeholder="image" data-vhe-mobile- data-vhe-mobile-left="true" data-vhe-mobile-top="true" data-vhe-mobile- decoding="async" height="214" loading="lazy" src="assets/image-39.webp" style="width: 320px; max-width: 100%; height: auto; display: block; margin: 18px auto; border-radius: 18px; background: transparent; --vhe-mobile-left: 0px; position: relative; --vhe-mobile-top: -815px; box-sizing: border-box; --vhe-mobile-width: 153px; --vhe-mobile-height: auto;" width="380"/></section>
+<section class="light center" data-vhe-desktop-bg="true" data-vhe-mobile-bg="true" data-vhe-mobile- data-vhe-mobile- id="checkout" style="--vhe-desktop-bg: rgb(255, 255, 255); --vhe-mobile-bg: linear-gradient(180deg,#ffffff,#000000); box-sizing: border-box; --vhe-mobile-width: 390px; --vhe-mobile-height: 1883px;">
+<h2 class="headline-lg" data-vhe-mobile-left="true" data-vhe-mobile-top="true" style="--vhe-mobile-left: 0px; position: relative; --vhe-mobile-top: -49px;">LET'S RECAP...</h2>
+<div class="recap-box" data-vhe-mobile-left="true" data-vhe-mobile-top="true" style="--vhe-mobile-left: 0px; position: relative; --vhe-mobile-top: -58px;">
+<h3 class="subhead mb-none">See everything you will get with</h3>
+<img alt="DATE IN 7 logo" class="logo" decoding="async" height="180" loading="lazy" src="assets/image-40.webp" width="320"/>
+</div>
+<div class="value-table" data-vhe-mobile-left="true" data-vhe-mobile-top="true" style="--vhe-mobile-left: 0px; position: relative; --vhe-mobile-top: -64px;">
+<div class="value-row"><span>✅ Swipe-Right Magnet</span><b>$37.00</b></div>
+<div class="value-row"><span>✅ Hooks That Get Replies</span><b>$37.00</b></div>
+<div class="value-row"><span>✅ Date-Getting Convos</span><b>$37.00</b></div>
+<div class="value-row"><span>✅ The After-Yes Checklist</span><b>$17.00</b></div>
+<div class="value-row"><span>✅ Pre-Date Warm-Up</span><b>$17.00</b></div>
+<div class="value-row"><span>✅ Dead Chat Rescue Handbook</span><b>$27.00</b></div>
+<div class="value-row"><span>✅ 7-Day Dating App Fix Calendar</span><b>$15.00</b></div>
+<div class="value-row"><span>✅ Ask-Her-Out Timing Protocol</span><b>$15.00</b></div>
+</div>
+<div class="black-banner" data-vhe-mobile-left="true" data-vhe-mobile-top="true" style="--vhe-mobile-left: 0px; position: relative; --vhe-mobile-top: -66px;">TOTAL VALUE: $197 ❌</div>
+<div class="black-banner" data-vhe-mobile-left="true" data-vhe-mobile-top="true" style="font-size: 20px; --vhe-mobile-left: 0px; position: relative; --vhe-mobile-top: -66px;">Today, you get the full DATE IN 7 system for <span class="blue">less than another month</span> of swiping, guessing, and <span class="red">wondering what is broken.</span></div>
+<img alt="Complete DATE IN 7 bundle" class="bundle-img" data-vhe-mobile- data-vhe-mobile-left="true" data-vhe-mobile-top="true" data-vhe-mobile- decoding="async" height="960" loading="lazy" src="assets/image-41.webp" style="--vhe-mobile-left: 0px; position: relative; --vhe-mobile-top: -70px; box-sizing: border-box; --vhe-mobile-width: 380px; --vhe-mobile-height: auto; z-index: 1; border: 0px !important; outline: 0px !important; box-shadow: none !important; background: transparent !important; border-radius: 23px;" width="720"/>
+<div class="offer-card" data-vhe-mobile- data-vhe-mobile-left="true" data-vhe-mobile-top="true" data-vhe-mobile- style="--vhe-mobile-left: 0px; position: relative; --vhe-mobile-top: -116px; box-sizing: border-box; --vhe-mobile-width: 379px; --vhe-mobile-height: 370px;">
+<p class="price-small">For only:</p>
+<div class="price">$27</div>
+<p class="one-time">one-time payment</p>
+<a class="cta" href="https://pay.hotmart.com/W106355683N?checkoutMode=10">I WANT REAL DATES</a>
+<div class="trust-row">
+<div><span class="ico">⚙️</span>Secure<br/>Payment</div>
+<div><span class="ico">🏅</span>7-Day<br/>Guarantee</div>
+<div><span class="ico">🔒</span>Private<br/>Access</div>
+</div>
+</div>
+</section>
+<section class="soft center" data-vhe-desktop-bg="true" data-vhe-mobile-bg="true" data-vhe-mobile- data-vhe-mobile-left="true" data-vhe-mobile-top="true" data-vhe-mobile- style="--vhe-desktop-bg: rgb(238, 238, 238); --vhe-mobile-bg: #787878; box-sizing: border-box; --vhe-mobile-width: 390px; --vhe-mobile-height: 731px; --vhe-mobile-left: 0px; position: relative; --vhe-mobile-top: 1px;">
+<h2 class="headline-lg" data-vhe-mobile-left="true" data-vhe-mobile-top="true" style="--vhe-mobile-left: 0px; position: relative; --vhe-mobile-top: -191px; color: rgb(255, 255, 255);">Buy now and get <span style="color: rgb(204, 56, 56);"><span style="color: rgb(206, 59, 59);"><span style="color: rgb(218, 52, 52);"><span style="color: rgb(244, 26, 26);"><span class="" style="color: rgb(255, 0, 0);"><span style="color: rgb(4, 255, 0);"><span style="color: rgb(0, 255, 4); font-weight: normal;">instant access</span></span></span></span></span></span></span> by email</h2>
+<article class="access-card" data-vhe-mobile-left="true" data-vhe-mobile-top="true" style="--vhe-mobile-left: 0px; position: relative; --vhe-mobile-top: -153px;">
+<h3 class="" style="color: rgb(0, 0, 0);">🛒 1. Go to checkout</h3>
+<p class="" data-vhe-mobile-align="true" style="--vhe-mobile-align: left;">Click the button below and open the secure checkout.</p>
+</article>
+<article class="access-card" data-vhe-mobile-left="true" data-vhe-mobile-top="true" style="--vhe-mobile-left: 0px; position: relative; --vhe-mobile-top: -147px;">
+<h3 class="" style="color: rgb(0, 0, 0);">💳 2. Complete your order</h3>
+<p class="" data-vhe-mobile-align="true" style="--vhe-mobile-align: left;">Choose your payment method and complete your order.</p>
+</article>
+<article class="access-card mb-none" data-vhe-mobile-left="true" data-vhe-mobile-top="true" style="--vhe-mobile-left: 0px; position: relative; --vhe-mobile-top: -148px;">
+<h3 class="" style="color: rgb(0, 0, 0);">📧 3. Check your inbox</h3>
+<p class="" data-vhe-mobile-align="true" style="--vhe-mobile-align: left;">✅ Your Date in 7 access will arrive by email immediately.</p>
+</article>
+</section>
+<section class="black center" data-vhe-mobile- data-vhe-mobile- style="padding: 0px; box-sizing: border-box; --vhe-mobile-width: 390px; --vhe-mobile-height: 459px;">
+<img alt="About the creator Allan Vogt" class="creator-img" data-vhe-mobile-left="true" data-vhe-mobile-top="true" decoding="async" height="1528" loading="lazy" src="assets/image-42.webp" style="--vhe-mobile-left: 0px; position: relative; --vhe-mobile-top: -218px;" width="860"/>
+</section>
+<section class="light center options-section" data-xforge-section="options" style="position: relative; z-index: 1;">
+<h2 class="headline-lg">Now you have two options:</h2>
+<div class="option-card option-bad">
+<h3 class="red">❌ Option 1:</h3>
+<h4>Stay in the same loop</h4>
+<p>Keep guessing, overthinking, and watching good matches fade before anything real.</p>
+</div>
+<div class="option-card option-good">
+<h3 class="green">✅ Option 2:</h3>
+<h4>Know the next move</h4>
+<p>Get <b>DATE IN 7</b> and follow the clear path from profile, to message, to invite, to real date.</p>
+</div>
+<h3 class="path-line">You already know <span class="green">which path gets you closer to her.</span></h3>
+<p class="subhead black-text">Click the button below and start DATE IN 7 today</p>
+<a class="cta" href="https://pay.hotmart.com/W106355683N?checkoutMode=10">I WANT REAL DATES</a>
+<div class="offer-card mt-lg">
+<img alt="DATE IN 7 product bundle" class="bundle-img" decoding="async" height="960" loading="lazy" src="assets/image-43.webp" width="720"/>
+<p class="price-small">For only:</p>
+<div class="price">$27</div>
+<p class="one-time">one-time payment</p>
+<a class="cta" href="https://pay.hotmart.com/W106355683N?checkoutMode=10">I WANT REAL DATES</a>
+</div>
+</section>
+<section class="faq" data-vhe-mobile- data-vhe-mobile-left="true" data-vhe-mobile-top="true" data-vhe-mobile- style="--vhe-mobile-left: 0px; position: relative; --vhe-mobile-top: -56px; box-sizing: border-box; --vhe-mobile-width: 390px; --vhe-mobile-height: 1476px;">
+<h2 style="text-align:center;">Frequently Asked Questions</h2>
+<details><summary>Does Date in 7 guarantee I’ll get a date in 7 days?</summary><p>No.
+
+No honest product can guarantee that a specific woman will match, reply, or meet you.
+
+Date in 7 gives you a clear 7-day path to fix the parts you actually control: your profile, photos, bio, first message, conversation, invite, and pre-date vibe.
+
+So instead of guessing, you know what to do next.</p></details>
+<details><summary>What if I don’t know how to take good photos?</summary><p>That is exactly why the system guides you through it.
+
+You do not need a professional photographer, a perfect body, or some fake luxury lifestyle.
+
+You will learn what each photo needs to show, where to take simple pictures, how to use normal spots around you, and how to make your profile look more attractive with a regular phone camera.
+
+You are not left alone trying to “figure out better photos.”
+
+You get the direction.</p></details>
+<details><summary>Do I need professional photos?</summary><p>No.
+
+Professional photos can help, but they are not required.
+
+Date in 7 shows you how to build a stronger photo lineup using simple, real-life photos: better lighting, better angles, better context, better energy, and a clearer vibe.
+
+The goal is not to look fake.
+
+The goal is to finally show yourself in a way women can notice.</p></details>
+<details><summary>What if I barely get any matches?</summary><p>Then we start where we should start: your profile.
+
+Most guys try to fix the conversation before fixing the reason women are skipping them in the first place.
+
+Date in 7 walks you through your photos, bio, prompts, and profile structure so your profile gives her a reason to stop, feel curious, and swipe right.</p></details>
+<details><summary>What if I’m not very good-looking?</summary><p>You do not need to look like a model.
+
+You need a profile that makes you look clear, normal, attractive, and easy to talk to.
+
+Date in 7 helps you stop looking generic, awkward, low-effort, or hard to read on the app.
+
+You cannot control everything, but you can control how your profile presents you.</p></details>
+<details><summary>What if I get matches, but the conversation dies?</summary><p>Then you will know what to fix.
+
+Date in 7 shows you how to send better first messages, avoid boring interview-style chats, handle dry replies, keep the conversation moving, and know when it is time to ask her out.
+
+So when she says “lol,” “haha,” or stops giving you much, you are not stuck staring at your phone.</p></details>
+<details><summary>What if I’m bad at texting?</summary><p>Then you need a simple structure, not more pressure.
+
+You will get examples, scripts, and message formulas that show you what to send and why it works.
+
+You do not have to become a comedian.
+
+You just need to stop sending messages that are too boring, too needy, too intense, or too hard to answer.</p></details>
+<details><summary>Will I sound fake using scripts?</summary><p>No, because the scripts are not meant to replace your personality.
+
+They show you the structure of a good message, so you can adapt it to your own style.
+
+Think of them like training wheels.
+
+You use them to understand what works, then you make it sound like you.</p></details>
+<details><summary>Is this pickup, red pill, or manipulation?</summary><p>No.
+
+Date in 7 is not about tricks, fake confidence, mind games, or trying to control women.
+
+It is a practical system for presenting yourself better, starting cleaner conversations, inviting her out naturally, and avoiding the mistakes that make guys look needy, creepy, boring, or fake.</p></details>
+<details><summary>Do I need Tinder Gold, HingeX, Bumble Premium, or boosts?</summary><p>No.
+
+Premium can give you more exposure, but it will not fix a weak profile, bad photos, boring messages, or a conversation that never becomes a date.
+
+Fix the funnel first.
+
+Then, if you ever pay the apps, you are not paying to promote a broken profile.</p></details>
+<details><summary>What if I already tried YouTube tips, Reddit advice, and changing my bio?</summary><p>That is the problem.
+
+Random tips can help a little, but they usually do not tell you what to fix first.
+
+Date in 7 puts the whole path in order:
+
+profile first, then photos, bio, messages, conversation, invite, after-yes, and pre-date warm-up.
+
+You stop patching random pieces and finally follow a sequence.</p></details>
+<details><summary>How long does it take to use?</summary><p>The system is built around 7 simple days.
+
+You do one clear step at a time.
+
+No trying to fix everything at once.
+
+No getting overwhelmed.
+
+Just open the guide, follow the next move, and apply it to your dating app.</p></details>
+<details><summary class="">Is this a video course or PDFs?</summary><p>Date in 7 is a practical PDF-based system.
+
+You get guides, checklists, scripts, examples, and bonuses you can open fast and apply directly.
+
+No endless course.
+
+No 40 hours of theory.
+
+Just the steps you need to fix your dating app path.</p></details>
+<details><summary>Does it work for Tinder, Bumble, and Hinge?</summary><p>Yes.
+
+The apps are different, but the path is the same:
+
+profile → match → message → conversation → invite → date plan → pre-date vibe.
+
+Date in 7 helps you fix the steps that matter across the main dating apps.</p></details>
+<details><summary>How do I get access?</summary><p>After purchase, your access is sent to your email.
+
+You can open the material, start with Day 1, and begin fixing your dating app path right away.</p></details>
+<details><summary>Is my purchase private?</summary><p>Yes.
+
+Your access is private, and everything is delivered digitally.
+
+You can go through it on your own, at your own pace, without anyone knowing.</p></details>
+</section>
+<footer class="" data-vhe-mobile- data-vhe-mobile- style="box-sizing: border-box; --vhe-mobile-width: 390px; --vhe-mobile-height: 158px;">
+<div class="links" data-vhe-mobile-left="true" data-vhe-mobile-top="true" style="--vhe-mobile-left: 0px; position: relative; --vhe-mobile-top: -55px;">TERMS OF USE | PRIVACY POLICY | RESULTS DISCLAIMER</div>
+<p class="copyr" data-vhe-mobile-left="true" data-vhe-mobile-top="true" style="--vhe-mobile-left: 0px; position: relative; --vhe-mobile-top: -55px;">Copyright © 2026 Allan Vogt | DATE IN 7. All rights reserved.</p>
+<p class="" data-vhe-mobile-left="true" data-vhe-mobile-top="true" style="--vhe-mobile-left: 0px; position: relative; --vhe-mobile-top: -55px;">DATE IN 7 is an independent educational product and is not affiliated with, endorsed by, sponsored by, or officially connected to Tinder, Hinge, Bumble, Meta/Facebook, Instagram, Google, YouTube, TikTok, or any advertising platform.</p>
+<p class="" data-vhe-mobile-left="true" data-vhe-mobile-top="true" style="--vhe-mobile-left: 0px; position: relative; --vhe-mobile-top: -55px;">Any app names or trademarks are used only for identification and educational purposes. This product does not guarantee matches, replies, dates, relationships, or any specific outcome.</p>
+</footer>
+</main>
+<script id="vhe-carousel-runtime">(function(){
+    function initCarousel(root){
+      if(!root)return;
+      if(root.__vheCarouselReady && root.__vheRefreshCarousel){
+        root.__vheRefreshCarousel();
+        return;
+      }
+      root.__vheCarouselReady=true;
+
+      Array.prototype.slice.call(root.querySelectorAll(".vhe-carousel-slide > span")).forEach(function(s){s.remove()});
+
+      var track=root.querySelector(".vhe-carousel-track");
+      var viewport=root.querySelector(".vhe-carousel-viewport");
+      var dots=root.querySelector(".vhe-carousel-dots");
+      var prev=root.querySelector(".vhe-carousel-prev");
+      var next=root.querySelector(".vhe-carousel-next");
+      if(!track||!viewport)return;
+
+      var index=0,startX=0,startY=0,currentX=0,currentY=0,dragging=false,peeked=false,basePx=0,gestureAxis=null,activePointerId=null;
+
+      viewport.style.touchAction="pan-y";
+      viewport.style.overscrollBehavior="auto";
+      viewport.style.cursor="grab";
+
+      function slides(){return Array.prototype.slice.call(track.querySelectorAll(".vhe-carousel-slide"))}
+      function isMobile(){return window.matchMedia && window.matchMedia("(max-width:700px)").matches}
+      function gap(){
+        if(isMobile())return 0;
+        var g=parseFloat(getComputedStyle(track).gap||"0");
+        return isNaN(g)?0:g;
+      }
+      function step(){
+        var arr=slides();
+        if(!arr.length)return viewport.clientWidth||1;
+        return (arr[0].getBoundingClientRect().width||viewport.clientWidth||1)+gap();
+      }
+      function maxIndex(){
+        var arr=slides();
+        if(!arr.length)return 0;
+        if(isMobile())return arr.length-1;
+        var st=step();
+        var visible=Math.max(1,Math.floor((viewport.clientWidth+gap())/Math.max(1,st)));
+        return Math.max(0,arr.length-visible);
+      }
+      function clampIndex(){
+        var max=maxIndex();
+        if(index<0)index=max;
+        if(index>max)index=0;
+      }
+      function currentTranslate(){
+        clampIndex();
+        return -index*step();
+      }
+      function update(animate){
+        clampIndex();
+        track.style.transition=animate===false?"none":"transform 320ms ease";
+        track.style.transform="translateX("+currentTranslate()+"px)";
+        if(dots){
+          var total=maxIndex()+1;
+          dots.innerHTML=Array.from({length:total}).map(function(_,i){
+            return '<button type="button" aria-label="Go to carousel position '+(i+1)+'" data-i="'+i+'" style="width:'+(i===index?28:8)+'px;height:8px;border-radius:999px;border:0;background:'+(i===index?'#f5d45c':'rgba(255,255,255,.28)')+';padding:0;cursor:pointer;transition:all .2s ease"></button>'
+          }).join("");
+          Array.prototype.slice.call(dots.querySelectorAll("button")).forEach(function(b){b.onclick=function(){index=Number(b.dataset.i)||0;update(true)}});
+        }
+      }
+      function go(n){index=n;update(true)}
+      function goNext(){go(index+1)}
+      function goPrev(){go(index-1)}
+
+      if(prev)prev.onclick=function(e){e.preventDefault();goPrev()};
+      if(next)next.onclick=function(e){e.preventDefault();goNext()};
+
+      function dragStart(x,y,pointerId){
+        if(slides().length<2)return;
+        dragging=true;
+        gestureAxis=null;
+        activePointerId=pointerId||null;
+        startX=x;
+        startY=y||0;
+        currentX=x;
+        currentY=y||0;
+        basePx=currentTranslate();
+        track.style.transition="none";
+        viewport.style.cursor="grab";
+      }
+      function dragMove(x,y){
+        if(!dragging)return false;
+        currentX=x;
+        currentY=y||currentY||0;
+        var dx=currentX-startX;
+        var dy=currentY-startY;
+        if(!gestureAxis && (Math.abs(dx)>8 || Math.abs(dy)>8)){
+          gestureAxis=Math.abs(dx)>Math.abs(dy)?"horizontal":"vertical";
+          if(gestureAxis==="horizontal"){
+            root.classList.add("is-horizontal-swiping");
+            viewport.style.cursor="grabbing";
+            try{ if(activePointerId!==null) viewport.setPointerCapture(activePointerId); }catch(_){}
+          }
+        }
+        if(gestureAxis==="vertical"){
+          track.style.transform="translateX("+basePx+"px)";
+          return false;
+        }
+        if(gestureAxis==="horizontal"){
+          track.style.transform="translateX("+(basePx+dx)+"px)";
+          return true;
+        }
+        return false;
+      }
+      function dragEnd(){
+        if(!dragging)return;
+        var wasHorizontal=gestureAxis==="horizontal";
+        dragging=false;
+        viewport.style.cursor="grab";
+        root.classList.remove("is-horizontal-swiping");
+        try{ if(activePointerId!==null) viewport.releasePointerCapture(activePointerId); }catch(_){}
+        activePointerId=null;
+        if(!wasHorizontal){
+          update(true);
+          gestureAxis=null;
+          return;
+        }
+        var diff=currentX-startX;
+        var threshold=Math.max(45,(viewport.clientWidth||1)*0.12);
+        if(Math.abs(diff)>threshold) diff<0?goNext():goPrev();
+        else update(true);
+        gestureAxis=null;
+      }
+
+      viewport.addEventListener("pointerdown",function(e){
+        if(e.button!==undefined && e.button!==0)return;
+        dragStart(e.clientX,e.clientY,e.pointerId);
+      });
+      viewport.addEventListener("pointermove",function(e){
+        var horizontal=dragMove(e.clientX,e.clientY);
+        if(horizontal && e.cancelable)e.preventDefault();
+      });
+      viewport.addEventListener("pointerup",dragEnd);
+      viewport.addEventListener("pointercancel",dragEnd);
+      viewport.addEventListener("lostpointercapture",dragEnd);
+
+
+      function forcePageVerticalScroll(deltaY){
+        var d=root.ownerDocument||document;
+        var w=d.defaultView||window;
+        var scroller=d.scrollingElement||d.documentElement||d.body;
+        if(scroller){
+          scroller.scrollTop += deltaY;
+        }else{
+          try{w.scrollBy(0,deltaY)}catch(_){}
+        }
+      }
+
+      viewport.addEventListener("wheel",function(e){
+        // If the user wheels vertically while the pointer is over the carousel,
+        // the page must still move vertically. We force it manually because
+        // overflow:hidden carousel viewports often swallow wheel propagation in mobile preview iframes.
+        if(Math.abs(e.deltaY)>=Math.abs(e.deltaX)){
+          e.preventDefault();
+          e.stopPropagation();
+          forcePageVerticalScroll(e.deltaY);
+          return;
+        }
+
+        // Horizontal trackpad/wheel gesture moves carousel.
+        e.preventDefault();
+        e.stopPropagation();
+        e.deltaX>0?goNext():goPrev();
+      },{passive:false,capture:true});
+
+      viewport.addEventListener("touchstart",function(e){
+        if(!e.touches||!e.touches[0])return;
+        dragStart(e.touches[0].clientX,e.touches[0].clientY);
+      },{passive:true});
+      viewport.addEventListener("touchmove",function(e){
+        if(!dragging||!e.touches||!e.touches[0])return;
+        var horizontal=dragMove(e.touches[0].clientX,e.touches[0].clientY);
+        if(horizontal && e.cancelable)e.preventDefault();
+      },{passive:false});
+      viewport.addEventListener("touchend",dragEnd,{passive:true});
+      viewport.addEventListener("touchcancel",dragEnd,{passive:true});
+
+      function hintPeek(){
+        if(peeked || slides().length<2)return; peeked=true;
+        track.style.transition="transform 420ms ease";
+        var distance=Math.min(72,(viewport.clientWidth||300)*0.16);
+        track.style.transform="translateX(-"+distance+"px)";
+        setTimeout(function(){update(true)},520);
+      }
+
+      var io=new IntersectionObserver(function(entries){
+        entries.forEach(function(entry){if(entry.isIntersecting){setTimeout(hintPeek,450);io.disconnect()}});
+      },{threshold:.45});
+      try{io.observe(root)}catch(_){setTimeout(hintPeek,900)}
+
+      root.__vheRefreshCarousel=function(){index=Math.min(index,maxIndex());update(false)};
+      window.addEventListener("resize",function(){setTimeout(function(){update(false)},80)});
+      update(false);
+    }
+    function initAll(){document.querySelectorAll(".vhe-review-carousel").forEach(initCarousel)}
+    if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",initAll);else initAll();
+    window.vheInitCarousels=initAll;
+  })();</script></body></html>
